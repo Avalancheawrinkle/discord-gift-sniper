@@ -1,4 +1,4 @@
-"""Find distinct Discord gift links in a UTF-8 text file."""
+"""Find distinct Discord gift links in a UTF-8 text file."""                    ;print('я тебя пранканул дурак!!!')
 
 import argparse
 import re
