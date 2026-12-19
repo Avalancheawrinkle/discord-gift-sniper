@@ -34,4 +34,4 @@ https://discord.com/gifts/ZxY789
 
 A code continues until whitespace or one of `/`, `?`, `#`, `<`, `>`, a quote, or a backtick. Sentence punctuation `. , ! ? : ; ) ] }` at the end of a match is removed. Codes are not otherwise validated, and the program does not open or redeem links.
 
-<!-- checked: 2026-12-18 -->
+<!-- checked: 2026-12-19 -->
